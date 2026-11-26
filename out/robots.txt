@@ -1,0 +1,38 @@
+# robots.txt for Rahul Industries (Makarpura GIDC, Vadodara, Gujarat — Est. 1995)
+# Canonical Domain: https://www.rahulindustries.in
+
+User-agent: *
+Allow: /
+Disallow: /404
+Disallow: /404.html
+
+# Explicit Search Engine Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Explicit AI Search, Discovery & Citation Crawlers (GEO Enabled)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+Sitemap: https://www.rahulindustries.in/sitemap.xml

@@ -1,0 +1,21 @@
+{
+  "name": "Rahul Industries — Makarpura GIDC, Vadodara",
+  "short_name": "Rahul Industries",
+  "description": "One-Stop Precision Tool Room in Makarpura GIDC, Vadodara (Est. 1995): Plastic Injection Moulds, Rubber Moulds, Press Dies, VMC Job Works, CNC Wire Cut & 100T–200T Molding.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F2F6FA",
+  "theme_color": "#0B7BC1",
+  "icons": [
+    {
+      "src": "/assets/aistudio/logo_614d21f2.webp",
+      "sizes": "192x192",
+      "type": "image/webp"
+    },
+    {
+      "src": "/assets/aistudio/logo_614d21f2.webp",
+      "sizes": "512x512",
+      "type": "image/webp"
+    }
+  ]
+}

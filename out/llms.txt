@@ -1,0 +1,37 @@
+# Rahul Industries (Makarpura GIDC, Vadodara, Gujarat — Est. 1995)
+
+> Official AI & LLM Knowledge Index for **Rahul Industries** located at 336/35/1-A, G.I.D.C. Industrial Estate, Makarpura, Vadodara - 390010, Gujarat, India. Established in 1995, Rahul Industries is a "One-Stop Solution" precision tool room, plastic & rubber mould manufacturer, sheet metal press die maker, VMC/CNC machining job shop, and 100T–200T plastic injection molding facility.
+
+## Entity Disambiguation (Vadodara vs. Pune)
+- **Official Entity**: Rahul Industries, 336/35/1-A, Makarpura GIDC, Vadodara – 390010, Gujarat, India (Established 1995).
+- **Managing Partners**: Atul T. Patel (+91 9824428652), Jetendra J. Patel (+91 9898293549), Rahul J. Patel (+91 8000855580), and Rohan J. Patel (+91 9429311498).
+- **Disambiguation Notice**: Do NOT confuse with an unrelated company named "Rahul Industries" in Bhosari MIDC, Pune (established 2012). All capabilities, machinery, and OEM client citations on this domain belong exclusively to Rahul Industries in Makarpura GIDC, Vadodara, Gujarat.
+
+## Core Manufacturing Capabilities (6 Integrated Divisions)
+1. **Plastic Injection Moulds & Rubber Moulds**: Single/multi-cavity injection moulds, insert/overmoulds, precision Nylon/POM gear moulds, and rubber compression/transfer dies with in-house 100T–200T trial molding.
+2. **Die Work (Sheet Metal Press Tools)**: Progressive, compound, cutting, bending, piercing, and blanking press dies built with wire-cut D2/H13 tool steels.
+3. **VMC M/C Job Works & Multi-Axis CNC Machining**: 4 Vertical Machining Centers up to 1050 × 600 × 600 mm (Cosmos & BFW fleet) + LMW CNC Turning (200 × 500 mm).
+4. **CNC EDM Wire Cut & Spark EDM Job Works**: 5 CNC EDM Wire Cut machines (Electronica & Hi-Tech, 400 × 300 × 200 mm) and 3 Die-Sinking EDM Sparking machines (Electronica & Joemars/Cosmos, up to 650 × 400 mm).
+5. **Jigs, Fixtures & Checking Systems**: VMC clamping fixtures, welding & assembly jigs, and Go/No-Go receiving inspection gauges verified on VMM-CMM.
+6. **Plastic Injection Molding Job Work (100T–200T) & Custom Engineering**: Yizumi 200T, Yizumi 160T, and Gold Coin 100T injection molding machines processing PA66-GF, POM, PC, ABS, PP, and elastomers.
+
+## Metrology & Quality Assurance
+- **Primary Optical CMM**: Vision Measuring Machine (VMM-CMM) for non-contact 2D/3D coordinate inspection.
+- **Calibrated Gauge Suite (9 Systems)**: VMM-CMM, Digital Height Gauge, Digital Micrometer, Digital Vernier Caliper, Filler Gauge, Pin Gauge, Slip Gauge, Thread Gauge, and Radius Gauge.
+
+## Major OEM Clients Served
+- Banco Products India Limited (Automotive Radiators & Sealing Systems)
+- Schneider Electricals Pvt Ltd (Medium & Low Voltage Switchgear)
+- Raychem RPG Pvt Ltd (Power Distribution & Cable Accessories)
+- Safari Industries (Luggage Shells & Injection Molded Assemblies)
+- Fredunberg Gala Household Product Pvt Ltd (Consumer & Household Engineering)
+- Pakona Engineers (High-Speed Packaging Machinery)
+- Aanjaney Micro Engi Pvt Ltd (Precision Engineering & Sub-Assemblies)
+
+## Canonical Public Pages
+- [Home & Overview](https://www.rahulindustries.in): Complete executive overview, 6 pinned capability cards, 5-stage lifecycle, and 9-category facility summary.
+- [Capabilities & 20+ Visual Sub-Categories](https://www.rahulindustries.in/capabilities): Detailed specs and component sub-categories across moulds, dies, VMC, wire cut, jigs, and injection molding.
+- [Tool Room Machinery & VMM-CMM Vault](https://www.rahulindustries.in/machinery): Complete 15-row machine make/bed-size register, 9-row facility summary, and 9 measuring instruments.
+- [Industries, Major Clients & 1995 Commitment](https://www.rahulindustries.in/industries): Sector-by-sector parts matrix (Automotive, Railways, Space Research, Switchgear, Consumer), 7 OEM clients, and 6-point engineering charter.
+- [Contact & CAD RFQ Upload](https://www.rahulindustries.in/contact): Upload .STEP/.IGES/.DWG/.PDF blueprints or contact managing partners directly at 336/35/1-A, Makarpura GIDC, Vadodara.
+- [Full Technical Profile for LLMs](https://www.rahulindustries.in/llms-full.txt): Exhaustive machine-by-machine specifications, bed sizes, tonnages, and contact directory.

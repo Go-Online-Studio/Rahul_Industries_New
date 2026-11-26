@@ -1,0 +1,69 @@
+# Rahul Industries (Makarpura GIDC, Vadodara, Gujarat) — Complete Technical & Machinery Dossier (`llms-full.txt`)
+
+## 1. Company Identity & Disambiguation
+- **Company Name**: Rahul Industries
+- **Establishment Year**: 1995 (30+ Years of Tool Room & Manufacturing Heritage)
+- **Plant Address**: 336/35/1-A, G.I.D.C. Industrial Estate, Makarpura, Vadodara - 390010, Gujarat, India
+- **Geo Coordinates**: Latitude 22.2405, Longitude 73.1845
+- **Official Email**: rahulind336@yahoo.co.in
+- **Canonical Website**: https://www.rahulindustries.in
+- **Operating Hours**: Monday – Saturday, 09:00 AM – 06:30 PM IST (Closed Sunday)
+- **Entity Disambiguation**: Rahul Industries in Makarpura GIDC, Vadodara (Est. 1995) is completely distinct from and unaffiliated with any company named Rahul Industries in Bhosari MIDC, Pune.
+
+## 2. Managing Partners & Direct Contact Numbers
+1. **Atul T. Patel** — Managing Partner (Tooling, Moulds & CommercialRFQ): `+91 98244 28652`
+2. **Jetendra J. Patel** — Managing Partner (VMC, CNC & Die Operations): `+91 98982 93549`
+3. **Rahul J. Patel** — Managing Partner (Wire Cut, EDM & Quality Control): `+91 80008 55580`
+4. **Rohan J. Patel** — Managing Partner (Injection Molding & New Product Development): `+91 94293 11498` (Official WhatsApp Hotline: `https://wa.me/919429311498`)
+
+## 3. Verbatim Company Charter (From Official Brochures)
+- **Establishment**: "Rahul Industries is a name known for its quality in service and prompt delivery. We have been established since 1995 and ever since the business has seen many changes and massive expansion in terms of infrastructure, customer family and turnover. Today we have a wide range of product and service platforms where we satisfy our customers by giving them solutions for the variety of hurdles they face in the path of their steady growth."
+- **Products & Services**: "At Rahul Industries we take pride in the variety of products and services we have to offer. We virtually produce and provide service for every product that is required for an Engineering business to function. Making moulds, dies, tools and a wide variety of engineering products, we proudly say that we are a 'ONE STOP SOLUTION' for our customers. Our products include a variety of jigs and fixtures required in industries, highly precise components used in the space research centers, and heavy components used in auto and rail industries."
+- **Our Goal**: "If you need a custom part, we can produce it. At Rahul Industries we provide you the right product, at the right price in your time frame. Because everyone at Rahul Industries understands that the world doesn’t stop and you don’t have time."
+
+## 4. Complete Machine Fleet Register (16 Verified Machine Lines)
+| Sr. | Machine Designation | Make / Brand | Size / Capacity | Qty | Primary Application |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 01 | VMC (Size 800 X 500 X 500) | BFW | 800 × 500 × 500 mm | 01 | High-speed mould core/cavity surfacing, 3D impellers & precision job works |
+| 02 | VMC (Size 600 X 500 X 500) | BFW | 600 × 500 × 500 mm | 01 (2 in PPT) | Precision aluminium/steel manifolds, electrode milling & batch machining |
+| 03 | VMC (Size 1050 X 600 X 600) | COSMOS | 1050 × 600 × 600 mm | 01 | Large-envelope 3-axis CNC milling for heavy die plates & aerospace fixtures |
+| 04 | CNC EDM Wirecut Machine (400 X 300 X 200) | ELECTRONICA | 400 × 300 × 200 mm | 03 | Multi-pass taper & profile cutting for press dies, punches & involute gears |
+| 05 | CNC EDM Wirecut Machine (400 X 300 X 200) | HI TECH | 400 × 300 × 200 mm | 02 | High-throughput hardened steel die-plate cutting (5 Wire Cut total fleet) |
+| 06 | EDM Sparking (500 X 300) | ELECTRONICA | 500 × 300 mm | 01 | Deep rib, blind pocket, hex/spline & fine surface erosion in hardened steel |
+| 07 | EDM Sparking (650 X 400) | JOEMARS / COSMOS | 650 × 400 mm | 01 (2 in PPT) | Large mould bolster & deep-cavity die sinking with copper/graphite electrodes |
+| 08 | DRO Milling (Size 250 X 1000) | ELECTRONICA | 250 × 1000 mm | 01 | Precision datum squaring, step milling, slot cutting & fixture plate prep |
+| 09 | Surface Grinding | Tool Room Precision | 225 × 400 mm | 02 | Micron-flatness finishing on die plates, stripper plates, punches & parallels |
+| 10 | Shaping Machine (Size 350 X 600) | Heavy Duty Industrial | 350 × 600 mm | 02 | Heavy stock removal, keyway slotting & rough block squaring |
+| 11 | Lathe Machine (Size 4.5') | Precision Tool Room | 4.5 Feet Bed | 02 | Cylindrical shaft turning, bush boring, threading & core-pin turning |
+| 12 | CNC Turning (Size 200 X 500) | LMW | 200 × 500 mm | 01 (2 in PPT) | High-speed CNC turning for rings, stepped shafts, nozzles & threaded inserts |
+| 13 | Drill Machine | Industrial Radial/Pillar | Standard Tool Room | 01 | Cooling channel drilling, dowel reaming & counterboring |
+| 14 | Injection Molding Machine (200 Ton) | YIZUMI | 200 Ton Clamping | 01 | Large housing, automotive bracket, luggage shell & multi-cavity molding |
+| 15 | Injection Molding Machine (160 Ton) | YIZUMI | 160 Ton Clamping | 01 | Medium engineering polymer components (Nylon, POM, PC, ABS) |
+| 16 | Injection Molding Machine (100 Ton) | GOLD COIN | 100 Ton Clamping | 01 | High-precision small gears, bobbins, seals & insert-molded components |
+
+## 5. Complete Quality & Metrology Instruments (9 Systems)
+1. **VMM-CMM (Vision Measuring Machine)**: Non-contact optical & 2D/3D coordinate measurement for complex gear tooth profiles, wire-cut apertures, and GD&T datums.
+2. **Digital Height Gauge**: Granite surface-plate vertical Z-axis step, bore center-height, and scribing verification.
+3. **Digital Micrometer**: Outside diameter, punch thickness, and ground shim measurement to 0.001 mm (1 micron) resolution.
+4. **Digital Vernier Caliper**: Rapid shop-floor and QC room measurement of outside, inside, step, and depth dimensions.
+5. **Filler Gauge (Feeler Gauge Set)**: Precision die-clearance, mould shut-off gap, and fixture parallelism verification.
+6. **Pin Gauge (Go / No-Go Plug Sets)**: Micro-hole diameter, piercing die aperture, and ejector pin bore inspection.
+7. **Slip Gauge (Gauge Block Set)**: Master calibration reference blocks for setting sine bars, height gauges, and comparator stands.
+8. **Thread Gauge (Ring & Plug Gauges)**: Metric, BSP, and UN internal/external thread pitch and pitch-diameter verification.
+9. **Radius Gauge**: Concave and convex corner fillet verification on press punches, bending dies, and mould cores.
+
+## 6. Major Clients & Industries Served
+- **Banco Products India Limited** (Vadodara — Automotive Thermal & Sealing Systems)
+- **Schneider Electricals Pvt Ltd** (Vadodara — Medium & Low Voltage Switchgear)
+- **Raychem RPG Pvt Ltd** (Halol / Vadodara — Power Distribution & Cable Accessories)
+- **Safari Industries** (Halol, Gujarat — Luggage Shells & Injection Molded Products)
+- **Fredunberg Gala Household Product Pvt Ltd** (Vadodara — Consumer & Household Engineering)
+- **Pakona Engineers** (Vadodara — High-Speed Packaging Machinery)
+- **Aanjaney Micro Engi Pvt Ltd** (Vadodara — Precision Engineering & Sub-Assemblies)
+
+## 7. Public Route Map
+- `https://www.rahulindustries.in` (`/index.html`)
+- `https://www.rahulindustries.in/capabilities` (`/capabilities.html`)
+- `https://www.rahulindustries.in/machinery` (`/machinery.html`)
+- `https://www.rahulindustries.in/industries` (`/industries.html`)
+- `https://www.rahulindustries.in/contact` (`/contact.html`)
