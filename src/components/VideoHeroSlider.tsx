@@ -315,10 +315,10 @@ export const VideoHeroSlider: React.FC<VideoHeroSliderProps> = ({
       </div>
 
       {/* FOREGROUND CONTENT OVERLAY — ANCHORED TO BOTTOM-LEFT SO VIDEO REMAINS FULLY VISIBLE */}
-      <div className="relative z-20 max-w-[1360px] mx-auto h-full min-h-[540px] sm:min-h-[640px] lg:min-h-full px-4 sm:px-6 lg:px-10 pt-10 pb-8 sm:py-12 lg:pb-14 flex flex-col justify-end">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 lg:gap-10">
+      <div className="relative z-20 max-w-[1360px] mx-auto h-full min-h-[540px] sm:min-h-[640px] lg:min-h-full px-4 sm:px-6 lg:px-10 pt-10 pb-5 sm:py-12 lg:pb-14 flex flex-col justify-end">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-3 sm:gap-6 lg:gap-10">
           {/* Bottom-Left Compact Copy & Action Block */}
-          <div className="max-w-xl space-y-3.5 sm:space-y-4">
+          <div className="max-w-xl space-y-2 sm:space-y-4">
             {/* Location & Year Kicker */}
             <div className="inline-flex items-center gap-2 text-[10px] sm:text-xs font-mono font-bold tracking-[0.16em] text-white/95 uppercase drop-shadow-xs">
               <span className="w-2 h-2 rounded-full bg-[#E85D2A] shrink-0 animate-pulse" />
@@ -326,13 +326,13 @@ export const VideoHeroSlider: React.FC<VideoHeroSliderProps> = ({
             </div>
 
             {/* Single H1 on the Home Page (SEO Compliant: Exactly 1 H1 per page) */}
-            <h1 className="text-3xl sm:text-5xl lg:text-[3.85rem] font-display font-extrabold tracking-tight text-white leading-[1.06] drop-shadow-md">
+            <h1 className="text-2xl sm:text-5xl lg:text-[3.85rem] font-display font-extrabold tracking-tight text-white leading-[1.06] drop-shadow-md">
               <span className="block">{currentSlide.titleLine1}</span>
               <span className="block text-sky-300">{currentSlide.titleLine2}</span>
             </h1>
 
-            {/* Concise Subtitle + Active Slide Spec Line */}
-            <div className="space-y-1.5">
+            {/* Concise Subtitle + Active Slide Spec Line (Desktop/Tablet) */}
+            <div className="hidden sm:block space-y-1.5">
               <p className="text-xs sm:text-base text-slate-100/95 font-medium leading-relaxed max-w-lg drop-shadow-xs">
                 {currentSlide.subtitle}
               </p>
@@ -341,15 +341,15 @@ export const VideoHeroSlider: React.FC<VideoHeroSliderProps> = ({
               </div>
             </div>
 
-            {/* Action Buttons (340px Mobile Responsive) */}
-            <div className="pt-1.5 flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-3.5">
+            {/* Action Buttons (Compact Row on Mobile) */}
+            <div className="pt-1 flex flex-row items-center gap-2 sm:gap-3.5">
               <button
                 type="button"
                 onClick={onRequestQuote}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-xs sm:text-sm font-bold text-white bg-[#E85D2A] hover:bg-[#d1491b] rounded-lg transition-all shadow-lg cursor-pointer"
+                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 sm:gap-2 px-4 sm:px-6 py-2.5 sm:py-3.5 text-xs sm:text-sm font-bold text-white bg-[#E85D2A] hover:bg-[#d1491b] rounded-lg transition-all shadow-lg cursor-pointer"
               >
                 <span>{currentSlide.primaryCtaLabel}</span>
-                <ArrowRight className="w-4 h-4 shrink-0" />
+                <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
               </button>
 
               <button
@@ -357,15 +357,15 @@ export const VideoHeroSlider: React.FC<VideoHeroSliderProps> = ({
                 onClick={() =>
                   onExploreCapabilities(currentSlide.secondaryCapabilityId)
                 }
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-xs sm:text-sm font-semibold text-white bg-slate-950/35 hover:bg-white/15 backdrop-blur-xs border border-white/65 hover:border-white rounded-lg transition-all cursor-pointer"
+                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3.5 sm:px-6 py-2.5 sm:py-3.5 text-xs sm:text-sm font-semibold text-white bg-slate-950/35 hover:bg-white/15 backdrop-blur-xs border border-white/65 hover:border-white rounded-lg transition-all cursor-pointer"
               >
-                <span>{currentSlide.secondaryCtaLabel}</span>
+                <span className="truncate">{currentSlide.secondaryCtaLabel}</span>
               </button>
             </div>
           </div>
 
           {/* Bottom-Right Slide Number Indicators, Progress Bar, Arrow Controls & Play/Pause Button (Padded so right FABs never overlap) */}
-          <div className="flex flex-wrap items-center justify-between sm:justify-start lg:justify-end gap-3 sm:gap-4 pr-0 sm:pr-16 lg:pr-16 pt-2">
+          <div className="flex flex-wrap items-center justify-between sm:justify-start lg:justify-end gap-3 sm:gap-4 pr-0 sm:pr-16 lg:pr-16 pt-1 sm:pt-2">
             {/* Slide Numbers + Auto-Slide Progress Track */}
             <div className="flex items-center gap-2.5 sm:gap-3 bg-slate-950/45 backdrop-blur-xs px-3.5 py-2 rounded-full border border-white/15">
               {HERO_VIDEO_SLIDES.map((slide, idx) => {
@@ -401,8 +401,8 @@ export const VideoHeroSlider: React.FC<VideoHeroSliderProps> = ({
               })}
             </div>
 
-            {/* Prev / Next & Play / Pause Controls */}
-            <div className="flex items-center gap-2">
+            {/* Prev / Next & Play / Pause Controls (Desktop/Tablet) */}
+            <div className="hidden sm:flex items-center gap-2">
               <button
                 type="button"
                 onClick={prevSlide}

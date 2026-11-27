@@ -267,7 +267,7 @@ export default function App() {
                           width={64}
                           height={64}
                           referrerPolicy="no-referrer"
-                          className="w-12 h-12 sm:w-16 sm:h-16 rounded-full object-contain bg-white p-1 border-2 border-[#0B7BC1] shadow-md shrink-0"
+                          className="w-12 h-12 sm:w-16 sm:h-16 rounded-full object-cover shrink-0"
                         />
                         <div className="min-w-0">
                           <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 text-[11px] sm:text-xs font-mono text-slate-600 dark:text-slate-400">
@@ -491,36 +491,42 @@ export default function App() {
                     </button>
                   </div>
 
-                  {/* Spacious 3-Column Facility Grid Showing Complete Names, Quantities & Makes */}
-                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-4">
-                    {PPT_FACILITIES_SUMMARY.map((f) => (
-                      <div
-                        key={f.srNo}
-                        onClick={() => navigateToPage('machinery')}
-                        className="p-4 sm:p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 hover:border-[#0B7BC1] cursor-pointer transition-all shadow-2xs hover:shadow-md flex items-start justify-between gap-3 sm:gap-4 group"
-                      >
-                        <div className="space-y-1.5 min-w-0">
-                          <div className="text-[11px] font-mono font-semibold text-slate-400 dark:text-slate-500">
-                            FACILITY 0{f.srNo}
+                  {/* Spacious 3-Column Facility Grid (Horizontal Scroller with Fade on Mobile) */}
+                  <div className="relative">
+                    <div className="flex overflow-x-auto no-scrollbar snap-x snap-mandatory gap-3.5 pb-2 pr-10 sm:grid sm:grid-cols-2 lg:grid-cols-3 sm:gap-4 sm:overflow-visible sm:pb-0 sm:pr-0">
+                      {PPT_FACILITIES_SUMMARY.map((f) => (
+                        <div
+                          key={f.srNo}
+                          onClick={() => navigateToPage('machinery')}
+                          className="shrink-0 w-[82%] max-w-[300px] snap-start sm:w-auto sm:max-w-none p-4 sm:p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 hover:border-[#0B7BC1] cursor-pointer transition-all shadow-2xs hover:shadow-md flex items-start justify-between gap-3 sm:gap-4 group"
+                        >
+                          <div className="space-y-1.5 min-w-0">
+                            <div className="text-[11px] font-mono font-semibold text-slate-400 dark:text-slate-500">
+                              FACILITY 0{f.srNo}
+                            </div>
+                            <h4 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white group-hover:text-[#0B7BC1] dark:group-hover:text-[#38BDF8] transition-colors leading-snug">
+                              {f.machine}
+                            </h4>
+                            <p className="text-xs font-mono text-slate-600 dark:text-slate-400 leading-relaxed break-words">
+                              {f.makeAndSizes}
+                            </p>
                           </div>
-                          <h4 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white group-hover:text-[#0B7BC1] dark:group-hover:text-[#38BDF8] transition-colors leading-snug">
-                            {f.machine}
-                          </h4>
-                          <p className="text-xs font-mono text-slate-600 dark:text-slate-400 leading-relaxed break-words">
-                            {f.makeAndSizes}
-                          </p>
-                        </div>
 
-                        <div className="shrink-0 flex flex-col items-center justify-center px-3 py-2 rounded-xl bg-[#F2F6FA] dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
-                          <span className="text-lg sm:text-2xl font-mono font-extrabold text-[#0B7BC1] dark:text-[#38BDF8] tabular-nums leading-none">
-                            {String(f.qty).padStart(2, '0')}
-                          </span>
-                          <span className="text-[10px] font-mono font-semibold text-slate-500 dark:text-slate-400 mt-1">
-                            {f.qty === 1 ? 'UNIT' : 'UNITS'}
-                          </span>
+                          <div className="shrink-0 flex flex-col items-center justify-center px-3 py-2 rounded-xl bg-[#F2F6FA] dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+                            <span className="text-lg sm:text-2xl font-mono font-extrabold text-[#0B7BC1] dark:text-[#38BDF8] tabular-nums leading-none">
+                              {String(f.qty).padStart(2, '0')}
+                            </span>
+                            <span className="text-[10px] font-mono font-semibold text-slate-500 dark:text-slate-400 mt-1">
+                              {f.qty === 1 ? 'UNIT' : 'UNITS'}
+                            </span>
+                          </div>
                         </div>
-                      </div>
-                    ))}
+                      ))}
+                    </div>
+                    <div
+                      aria-hidden="true"
+                      className="pointer-events-none absolute inset-y-0 right-0 w-10 bg-gradient-to-l from-[#F2F6FA] dark:from-[#111827] to-transparent sm:hidden"
+                    />
                   </div>
                 </div>
 
@@ -618,7 +624,7 @@ export default function App() {
       </main>
 
       {/* CENTER-ALIGNED INDUSTRIAL FOOTER */}
-      <footer className="bg-white dark:bg-[#070A10] border-t border-slate-200/90 dark:border-slate-800/90 py-12 sm:py-14 text-xs text-slate-600 dark:text-slate-400 transition-colors">
+      <footer className="bg-white dark:bg-[#070A10] border-t border-slate-200/90 dark:border-slate-800/90 pt-12 pb-24 sm:py-14 text-xs text-slate-600 dark:text-slate-400 transition-colors">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-10 flex flex-col items-center text-center space-y-8">
           {/* Top Centered Brand & Tagline */}
           <div className="flex flex-col items-center space-y-3 max-w-2xl">
@@ -629,7 +635,7 @@ export default function App() {
               height={56}
               loading="lazy"
               referrerPolicy="no-referrer"
-              className="w-14 h-14 rounded-full object-contain bg-white p-1 border-2 border-[#0B7BC1] shadow-sm"
+              className="w-14 h-14 rounded-full object-cover"
             />
             <div className="text-xl sm:text-2xl font-display font-extrabold text-[#0B7BC1] dark:text-white">
               {COMPANY_INFO.name}
@@ -740,14 +746,14 @@ export default function App() {
           1. Back to Top (Smaller than the other two)
           2. Direct Call Button
           3. Direct WhatsApp Button (919429311498) */}
-      <div className="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 flex flex-col items-center gap-2.5 sm:gap-3">
+      <div className="fixed bottom-3 right-3 sm:bottom-5 sm:right-5 z-40 flex flex-col items-center gap-2 sm:gap-3">
         {/* 1. Smaller Back to Top FAB */}
         <button
           type="button"
           onClick={scrollToTop}
           aria-label="Back to top"
           title="Back to Top"
-          className="w-10 h-10 rounded-full bg-white dark:bg-slate-800 text-slate-800 dark:text-white border border-slate-300 dark:border-slate-700 hover:border-[#0B7BC1] hover:text-[#0B7BC1] shadow-md hover:shadow-lg flex items-center justify-center transition-all cursor-pointer"
+          className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white dark:bg-slate-800 text-slate-800 dark:text-white border border-slate-300 dark:border-slate-700 hover:border-[#0B7BC1] hover:text-[#0B7BC1] shadow-md hover:shadow-lg flex items-center justify-center transition-all cursor-pointer"
         >
           <ArrowUp className="w-4 h-4" />
         </button>
@@ -757,7 +763,7 @@ export default function App() {
           href={`tel:+${PARTNERS[0].phoneRaw}`}
           aria-label="Call Rahul Industries"
           title={`Call ${PARTNERS[0].name} (${PARTNERS[0].phoneDisplay})`}
-          className="w-13 h-13 rounded-full bg-[#0B7BC1] hover:bg-[#0966a3] text-white shadow-lg hover:shadow-xl flex items-center justify-center transition-transform hover:scale-105"
+          className="w-11 h-11 sm:w-13 sm:h-13 rounded-full bg-[#0B7BC1] hover:bg-[#0966a3] text-white shadow-lg hover:shadow-xl flex items-center justify-center transition-transform hover:scale-105"
         >
           <Phone className="w-5 h-5" />
         </a>
@@ -771,7 +777,7 @@ export default function App() {
           rel="noopener noreferrer"
           aria-label="Chat on WhatsApp"
           title="WhatsApp Rahul Industries (+91 94293 11498)"
-          className="w-13 h-13 rounded-full bg-[#25D366] hover:bg-[#1ebe5a] text-white shadow-lg hover:shadow-xl flex items-center justify-center transition-transform hover:scale-105"
+          className="w-11 h-11 sm:w-13 sm:h-13 rounded-full bg-[#25D366] hover:bg-[#1ebe5a] text-white shadow-lg hover:shadow-xl flex items-center justify-center transition-transform hover:scale-105"
         >
           <svg
             viewBox="0 0 24 24"

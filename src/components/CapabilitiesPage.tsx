@@ -127,12 +127,24 @@ export const CapabilitiesPage: React.FC<CapabilitiesPageProps> = ({
             </div>
           </div>
 
-          {/* Interactive Division Filter Bar */}
-          <div className="mt-6 sm:mt-8 flex flex-wrap items-center gap-2">
+        </div>
+      </section>
+
+      {/* Sticky Interactive Division Filter Bar (Horizontal Scroller with Fade on Mobile) */}
+      <div className="sticky top-13 lg:top-16 z-30 bg-white/95 dark:bg-[#0E1420]/95 backdrop-blur-md border-b border-slate-200/90 dark:border-slate-800/80">
+        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-10 py-2.5 relative">
+          <div className="flex overflow-x-auto no-scrollbar flex-nowrap items-center gap-2 pr-10 pb-0.5 lg:flex-wrap lg:overflow-visible lg:pr-0 lg:pb-0">
             <button
               type="button"
-              onClick={() => setSelectedFilter('all')}
-              className={`px-3.5 py-2 rounded-xl text-xs font-mono font-semibold transition-all cursor-pointer ${
+              onClick={() => {
+                setSelectedFilter('all');
+                const el = document.getElementById('capabilities-content-top');
+                if (el) {
+                  const top = el.getBoundingClientRect().top + window.scrollY - 120;
+                  window.scrollTo({ top, behavior: 'smooth' });
+                }
+              }}
+              className={`shrink-0 whitespace-nowrap px-3.5 py-2 rounded-xl text-xs font-mono font-semibold transition-all cursor-pointer ${
                 selectedFilter === 'all'
                   ? 'bg-[#0B7BC1] text-white shadow-sm'
                   : 'bg-[#F2F6FA] dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-[#0B7BC1]'
@@ -144,8 +156,15 @@ export const CapabilitiesPage: React.FC<CapabilitiesPageProps> = ({
               <button
                 key={cap.id}
                 type="button"
-                onClick={() => setSelectedFilter(cap.id)}
-                className={`px-3 py-2 rounded-xl text-xs font-mono transition-all cursor-pointer text-left ${
+                onClick={() => {
+                  setSelectedFilter(cap.id);
+                  const el = document.getElementById('capabilities-content-top');
+                  if (el) {
+                    const top = el.getBoundingClientRect().top + window.scrollY - 120;
+                    window.scrollTo({ top, behavior: 'smooth' });
+                  }
+                }}
+                className={`shrink-0 whitespace-nowrap px-3 py-2 rounded-xl text-xs font-mono transition-all cursor-pointer text-left ${
                   selectedFilter === cap.id
                     ? 'bg-[#0B7BC1] text-white font-semibold shadow-sm'
                     : 'bg-[#F2F6FA] dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-[#0B7BC1]'
@@ -155,11 +174,18 @@ export const CapabilitiesPage: React.FC<CapabilitiesPageProps> = ({
               </button>
             ))}
           </div>
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-y-0 right-4 sm:right-6 w-10 bg-gradient-to-l from-white dark:from-[#0E1420] to-transparent lg:hidden"
+          />
         </div>
-      </section>
+      </div>
 
       {/* Detailed Division Sections + Visual Sub-Category Grids */}
-      <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-10 py-10 sm:py-14 space-y-12 sm:space-y-16">
+      <div
+        id="capabilities-content-top"
+        className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-10 py-10 sm:py-14 space-y-12 sm:space-y-16"
+      >
         {displayedCapabilities.map((cap) => {
           const isSky = cap.accentColor === 'sky';
           const accentHex = isSky ? '#0B7BC1' : '#E85D2A';
@@ -173,7 +199,7 @@ export const CapabilitiesPage: React.FC<CapabilitiesPageProps> = ({
               {/* Top Main Overview Block */}
               <div className="p-4 sm:p-8 lg:p-10 border-b border-slate-200/90 dark:border-slate-800">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-                  <div className="lg:col-span-7 space-y-4">
+                  <div className="lg:col-span-7 space-y-4 order-2 lg:order-1">
                     <div className="flex flex-wrap items-center gap-2 text-xs font-mono">
                       <span
                         style={{ color: accentHex }}
@@ -237,7 +263,7 @@ export const CapabilitiesPage: React.FC<CapabilitiesPageProps> = ({
                   </div>
 
                   {/* Right 5 Columns: Primary & Secondary Showcase Photos + Direct RFQ Button */}
-                  <div className="lg:col-span-5 space-y-4">
+                  <div className="lg:col-span-5 space-y-4 order-1 lg:order-2">
                     <div className="aspect-[16/10] rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-950 relative">
                       <img
                         src={cap.primaryImage}

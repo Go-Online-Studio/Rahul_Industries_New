@@ -142,7 +142,7 @@ export const StickyNavbar: React.FC<StickyNavbarProps> = ({
               width={40}
               height={40}
               referrerPolicy="no-referrer"
-              className={`rounded-full object-contain bg-white p-0.5 border border-[#0B7BC1]/60 shadow-2xs shrink-0 transition-all duration-300 group-hover:scale-105 group-hover:border-[#E85D2A] ${
+              className={`rounded-full object-cover shrink-0 transition-all duration-300 group-hover:scale-105 ${
                 isScrolled ? 'w-8 h-8 sm:w-9 sm:h-9' : 'w-9 h-9 sm:w-10 sm:h-10'
               }`}
             />
@@ -313,7 +313,7 @@ export const StickyNavbar: React.FC<StickyNavbarProps> = ({
                   width={36}
                   height={36}
                   referrerPolicy="no-referrer"
-                  className="w-9 h-9 rounded-full object-contain bg-white p-0.5 border border-[#0B7BC1] shrink-0"
+                  className="w-9 h-9 rounded-full object-cover shrink-0"
                 />
                 <div className="min-w-0">
                   <div className="text-base font-display font-extrabold text-[#0B7BC1] dark:text-white leading-none truncate">

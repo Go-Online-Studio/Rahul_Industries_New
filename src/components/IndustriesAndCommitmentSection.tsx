@@ -110,43 +110,59 @@ export const IndustriesAndCommitmentSection: React.FC<
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-            {/* Left 4 Columns: Sector Buttons (No unnecessary vertical stretching gaps or tiny unreadable thumbnails) */}
-            <div className="lg:col-span-4 flex flex-col justify-start gap-2.5">
-              {INDUSTRIES_SERVED.map((ind, idx) => {
-                const isSelected = ind.id === selectedIndustryId;
-                return (
-                  <button
-                    key={ind.id}
-                    type="button"
-                    onClick={() => setSelectedIndustryId(ind.id)}
-                    className={`w-full text-left px-4 py-3.5 rounded-xl border transition-all cursor-pointer flex items-center justify-between gap-3 ${
-                      isSelected
-                        ? 'bg-[#0B7BC1] border-[#0B7BC1] text-white shadow-md'
-                        : 'bg-white dark:bg-[#111827] border-slate-200 dark:border-slate-800 text-slate-800 dark:text-slate-200 hover:border-[#0B7BC1]'
-                    }`}
-                  >
-                    <div className="min-w-0">
-                      <div
-                        className={`text-[11px] font-mono ${
-                          isSelected ? 'text-sky-100' : 'text-slate-500 dark:text-slate-400'
-                        }`}
-                      >
-                        SECTOR 0{idx + 1}
-                      </div>
-                      <div className="text-sm sm:text-base font-bold leading-snug mt-0.5">
-                        {ind.sector}
-                      </div>
-                    </div>
-                    <span
-                      className={`font-mono text-sm shrink-0 ${
-                        isSelected ? 'text-white' : 'text-slate-400'
+            {/* Left 4 Columns: Sector Buttons (Sticky Horizontal Scroller with Fade on Mobile) */}
+            <div className="lg:col-span-4 sticky top-13 z-30 bg-[#F2F6FA]/95 dark:bg-[#0B0F17]/95 backdrop-blur-md py-2 -mx-4 px-4 sm:-mx-6 sm:px-6 border-b border-slate-200/80 dark:border-slate-800/80 lg:static lg:bg-transparent lg:dark:bg-transparent lg:backdrop-blur-none lg:border-b-0 lg:p-0 lg:m-0 relative">
+              <div className="flex overflow-x-auto no-scrollbar flex-nowrap gap-2 pr-10 lg:flex-col lg:overflow-visible lg:pr-0 lg:gap-2.5">
+                {INDUSTRIES_SERVED.map((ind, idx) => {
+                  const isSelected = ind.id === selectedIndustryId;
+                  return (
+                    <button
+                      key={ind.id}
+                      type="button"
+                      onClick={() => {
+                        setSelectedIndustryId(ind.id);
+                        if (detailPanelRef.current) {
+                          const offset = window.innerWidth < 1024 ? 125 : 85;
+                          const top =
+                            detailPanelRef.current.getBoundingClientRect().top +
+                            window.scrollY -
+                            offset;
+                          window.scrollTo({ top, behavior: 'smooth' });
+                        }
+                      }}
+                      className={`shrink-0 lg:w-full text-left px-3.5 py-2.5 lg:px-4 lg:py-3.5 rounded-xl border transition-all cursor-pointer flex items-center justify-between gap-2.5 lg:gap-3 ${
+                        isSelected
+                          ? 'bg-[#0B7BC1] border-[#0B7BC1] text-white shadow-md'
+                          : 'bg-white dark:bg-[#111827] border-slate-200 dark:border-slate-800 text-slate-800 dark:text-slate-200 hover:border-[#0B7BC1]'
                       }`}
                     >
-                      →
-                    </span>
-                  </button>
-                );
-              })}
+                      <div className="min-w-0">
+                        <div
+                          className={`text-[10px] lg:text-[11px] font-mono ${
+                            isSelected ? 'text-sky-100' : 'text-slate-500 dark:text-slate-400'
+                          }`}
+                        >
+                          SECTOR 0{idx + 1}
+                        </div>
+                        <div className="text-xs lg:text-base font-bold leading-snug mt-0.5 whitespace-nowrap lg:whitespace-normal">
+                          {ind.sector}
+                        </div>
+                      </div>
+                      <span
+                        className={`hidden lg:inline font-mono text-sm shrink-0 ${
+                          isSelected ? 'text-white' : 'text-slate-400'
+                        }`}
+                      >
+                        →
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-y-0 right-0 w-10 bg-gradient-to-l from-[#F2F6FA] dark:from-[#0B0F17] to-transparent lg:hidden"
+              />
             </div>
 
             {/* Right 8 Columns: Active Sector Visual Sub-Categories & Specs */}

@@ -43,8 +43,8 @@ export const BlueprintProcessSection: React.FC<BlueprintProcessSectionProps> = (
           ease: 'none',
           scrollTrigger: {
             trigger: triggerEl,
-            start: 'top 90%',
-            end: 'top 125px',
+            start: 'top 80%',
+            end: 'top 80px',
             scrub: 0.35,
           },
         });
@@ -62,8 +62,8 @@ export const BlueprintProcessSection: React.FC<BlueprintProcessSectionProps> = (
           ease: 'none',
           scrollTrigger: {
             trigger: triggerEl,
-            start: 'top 90%',
-            end: 'top 125px',
+            start: 'top 80%',
+            end: 'top 80px',
             scrub: 0.35,
           },
         });

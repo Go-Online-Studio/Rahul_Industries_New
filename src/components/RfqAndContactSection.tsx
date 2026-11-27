@@ -281,7 +281,7 @@ I would like to request an engineering quotation:
                     <select
                       value={selectedService}
                       onChange={(e) => setSelectedService(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F2F6FA] dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs sm:text-sm text-slate-900 dark:text-white focus:outline-none focus:border-[#0B7BC1]"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F2F6FA] dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-base sm:text-sm text-slate-900 dark:text-white focus:outline-none focus:border-[#0B7BC1]"
                     >
                       {SERVICE_OPTIONS.map((opt) => (
                         <option key={opt} value={opt}>
@@ -298,7 +298,7 @@ I would like to request an engineering quotation:
                     <select
                       value={selectedMaterial}
                       onChange={(e) => setSelectedMaterial(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F2F6FA] dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs sm:text-sm text-slate-900 dark:text-white focus:outline-none focus:border-[#0B7BC1]"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F2F6FA] dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-base sm:text-sm text-slate-900 dark:text-white focus:outline-none focus:border-[#0B7BC1]"
                     >
                       {MATERIAL_OPTIONS.map((opt) => (
                         <option key={opt} value={opt}>
@@ -318,7 +318,7 @@ I would like to request an engineering quotation:
                     <select
                       value={selectedTolerance}
                       onChange={(e) => setSelectedTolerance(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F2F6FA] dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs sm:text-sm text-slate-900 dark:text-white focus:outline-none focus:border-[#0B7BC1]"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F2F6FA] dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-base sm:text-sm text-slate-900 dark:text-white focus:outline-none focus:border-[#0B7BC1]"
                     >
                       {TOLERANCE_OPTIONS.map((opt) => (
                         <option key={opt} value={opt}>
@@ -337,7 +337,7 @@ I would like to request an engineering quotation:
                       value={batchQuantity}
                       onChange={(e) => setBatchQuantity(e.target.value)}
                       placeholder="e.g., 2 Cavity Mould + 10,000 pcs/month"
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F2F6FA] dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs sm:text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-[#0B7BC1]"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F2F6FA] dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-base sm:text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-[#0B7BC1]"
                     />
                   </div>
                 </div>
@@ -415,7 +415,7 @@ I would like to request an engineering quotation:
                       value={contactName}
                       onChange={(e) => setContactName(e.target.value)}
                       placeholder="e.g., Rajesh Sharma (Head of Tooling)"
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F2F6FA] dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs sm:text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-[#0B7BC1]"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F2F6FA] dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-base sm:text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-[#0B7BC1]"
                     />
                   </div>
 
@@ -428,7 +428,7 @@ I would like to request an engineering quotation:
                       value={companyName}
                       onChange={(e) => setCompanyName(e.target.value)}
                       placeholder="e.g., Apex Electricals Pvt Ltd"
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F2F6FA] dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs sm:text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-[#0B7BC1]"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F2F6FA] dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-base sm:text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-[#0B7BC1]"
                     />
                   </div>
 
@@ -441,7 +441,7 @@ I would like to request an engineering quotation:
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="procurement@company.com"
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F2F6FA] dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs sm:text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-[#0B7BC1]"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F2F6FA] dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-base sm:text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-[#0B7BC1]"
                     />
                   </div>
 
@@ -454,7 +454,7 @@ I would like to request an engineering quotation:
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       placeholder="+91 98244 XXXXX"
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F2F6FA] dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs sm:text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-[#0B7BC1]"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F2F6FA] dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-base sm:text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-[#0B7BC1]"
                     />
                   </div>
                 </div>
